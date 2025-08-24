@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>D4 Studios Loadingscreen</title>
+    <link rel="stylesheet" href="main.css">
+    <style>
+
+    </style>
+</head>
+<body>
+    <video id="video-background" autoplay muted loop>
+        <source src="asset_pack/video.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+    </video>
+    
+    <div class="overlay"></div>
+    
+    <div class="container">
+        <div class="header">
+            <div class="server-name">ROLEPLAY SERVER</div>
+            <div class="music-controls">
+                <button class="music-btn" id="play-pause">▶</button>
+                <input type="range" class="volume-slider" id="volume" min="0" max="1" step="0.01" value="0.5">
+            </div>
+        </div>
+        
+        <div class="main-content">
+            <div class="logo">IB</div>
+            <div class="welcome-text">Welcome to Our Server</div>
+            
+            <div class="progress-container">
+                <div class="progress-bar" id="progress-bar"></div>
+            </div>
+            
+            <div class="loading-text" id="loading-text">Loading world resources...</div>
+        </div>
+        
+        <div class="footer">
+            <div class="server-info">
+                <div class="info-item">🌐 San Andreas</div>
+                <div class="info-item">⭐ IceBerg Framework</div>
+            </div>
+            
+            <div class="cfx-credit">
+                Powered by <strong>D4 Studios</strong>
+            </div>
+        </div>
+        
+        <div class="key-hint">
+            Press <span class="key">SPACE</span> to toggle music
+        </div>
+    </div>
+    
+    <audio id="background-music" loop>
+        <source src="asset_pack/audio.mp3" type="audio/mp3">
+        Your browser does not support the audio element.
+    </audio>
+    <script src="functions.js"></script>
+</body>
+</html>
